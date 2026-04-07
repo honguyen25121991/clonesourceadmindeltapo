@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>515569708748-5lnm4tp7qnotup7acqtpbj1flcveu76e.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.515569708748-5lnm4tp7qnotup7acqtpbj1flcveu76e</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAtT_5e1C3gGfTI7At1yC1JJ8_6HBSK7js</string>
+	<key>GCM_SENDER_ID</key>
+	<string>515569708748</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>net.vietvang.posadmin</string>
+	<key>PROJECT_ID</key>
+	<string>test-push-nofitication</string>
+	<key>STORAGE_BUCKET</key>
+	<string>test-push-nofitication.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:515569708748:ios:0a868c3330f2b5eca91c69</string>
+</dict>
+</plist>

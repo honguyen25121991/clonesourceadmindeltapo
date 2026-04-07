@@ -1,0 +1,76 @@
+apply plugin: "com.android.application"
+apply plugin: "com.facebook.react"
+apply plugin: "org.jetbrains.kotlin.android"
+
+react {
+    hermesEnabled = true
+}
+
+android {
+    ndkVersion rootProject.ext.ndkVersion
+    buildToolsVersion rootProject.ext.buildToolsVersion
+    compileSdkVersion rootProject.ext.compileSdkVersion
+    namespace "net.vietvangadmin"
+
+    defaultConfig {
+        applicationId "net.vietvangadmin"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 15
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+        }
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
+        }
+    }
+    packagingOptions {
+        pickFirst "**/*.so"
+    }
+}
+
+dependencies {
+     implementation("com.facebook.react:react-android")
+    implementation("com.facebook.react:hermes-android")
+
+    // Autolinked native modules
+    implementation project(':react-native-vector-icons')
+    implementation project(':notifee_react-native')
+    implementation project(':react-native-async-storage_async-storage')
+    implementation project(':react-native-community_netinfo')
+    implementation project(':react-native-firebase_app')
+    implementation project(':react-native-firebase_messaging')
+    implementation project(':react-native-blob-util')
+    implementation project(':react-native-date-picker')
+    implementation project(':react-native-fs')
+    implementation project(':react-native-gesture-handler')
+    implementation project(':react-native-image-picker')
+    implementation project(':react-native-mail')
+    implementation project(':react-native-network-info')
+    implementation project(':react-native-reanimated')
+    implementation project(':react-native-safe-area-context')
+    implementation project(':react-native-screens')
+    implementation project(':react-native-svg')
+    implementation project(':react-native-tcp-socket')
+    implementation project(':react-native-documents_picker')
+}
+configurations.all {
+    resolutionStrategy {
+        force "androidx.core:core:1.15.0"
+        force "androidx.core:core-ktx:1.15.0"
+    }
+}

@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "515569708748",
+    "project_id": "test-push-nofitication",
+    "storage_bucket": "test-push-nofitication.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515569708748:android:d04174021e58e842a91c69",
+        "android_client_info": {
+          "package_name": "net.vietvangadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "515569708748-4f96ssqaj15h845aq5pisennbl7qcmqq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "net.vietvangadmin",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "515569708748-1pomqg89foc1bo1s6401gq2ahr7incbp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdhlor1AHzgBv3n8KTNtRFKapXi9sRync"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "515569708748-1pomqg89foc1bo1s6401gq2ahr7incbp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "515569708748-5lnm4tp7qnotup7acqtpbj1flcveu76e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.vietvang.posadmin",
+                "app_store_id": "6444600679"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
